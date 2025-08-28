@@ -1,0 +1,14 @@
+{
+  "I love this hackathon!": {
+    "label": "POSITIVE",
+    "score": 0.98
+  },
+  "This project is terrible.": {
+    "label": "NEGATIVE",
+    "score": 0.95
+  },
+  "The product is okay, not great.": {
+    "label": "NEUTRAL",
+    "score": 0.65
+  }
+}
